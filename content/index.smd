@@ -1,0 +1,11 @@
+---
+.title = "Home",
+.date = .date("2026-12-11T00:00:00"),
+.layout = "index.shtml",
+---
+
+Hi, I'm Jan.
+
+- CTO at [Staffinity Technologies GmbH](https://staffinity.ai)
+- Bassist at Number 1 Folk-Metal Band [Feuerschwanz](https://feuerschwanz.de)
+- Board-Member of [EuroZig e.V.](https://eurozig.eu)
